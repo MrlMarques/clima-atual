@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Clima Local",
+  "description": "Uma aplicação de previsão do tempo que utiliza sua localização para fornecer informações detalhadas sobre temperatura, chuva, vento, umidade e sol, com gráficos interativos.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
